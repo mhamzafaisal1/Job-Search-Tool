@@ -1,0 +1,58 @@
+# Secrets and local config
+.env
+.env.local
+.env.*.local
+
+# Notion setup cache (database IDs on your workspace)
+.notion_state.json
+
+# Personal resume — keep your copy local only
+resume.docx
+resume.pdf
+
+# Generated resumes and cover letters
+data/output/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temp files
+*.log
+*.tmp
+.cache/

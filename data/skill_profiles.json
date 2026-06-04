@@ -1,0 +1,279 @@
+[
+  {
+    "skill": "Docker",
+    "category": "DevOps",
+    "relatedTo": ["Node.js", "Express", "API deployment", "environment variables", "Linux", "Python", "FastAPI"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "medium",
+    "acceptableClaims": [
+      "Containerized Node.js/Python applications using Docker",
+      "Used Docker and docker-compose for local development and deployment testing",
+      "Managed environment-based configuration with Docker"
+    ],
+    "blockedClaims": [
+      "Managed production Docker infrastructure",
+      "Built Kubernetes-based container orchestration",
+      "Optimized Docker image layers for production CI/CD"
+    ]
+  },
+  {
+    "skill": "Kafka",
+    "category": "Backend/Event Streaming",
+    "relatedTo": ["event-driven architecture", "machine telemetry", "Node.js", "Python", "data pipelines", "MongoDB", "async processing"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "high",
+    "acceptableClaims": [
+      "Built Kafka-based prototypes for event-driven data processing",
+      "Developed a Kafka producer/consumer pipeline for machine telemetry ingestion",
+      "Worked with async event processing patterns using Kafka"
+    ],
+    "blockedClaims": [
+      "Managed production Kafka clusters",
+      "Optimized Kafka partitions and consumer lag in production",
+      "Architected multi-broker Kafka deployments"
+    ]
+  },
+  {
+    "skill": "AWS",
+    "category": "Cloud",
+    "relatedTo": ["Node.js", "Python", "API deployment", "environment variables", "MongoDB Atlas", "backend services"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "high",
+    "acceptableClaims": [
+      "Deployed Node.js/Python APIs on AWS EC2 with environment-based configuration",
+      "Managed S3 buckets for file storage and static assets",
+      "Configured AWS environment variables and IAM roles for API access"
+    ],
+    "blockedClaims": [
+      "Designed scalable AWS cloud infrastructure",
+      "Managed VPCs, security groups, and multi-region deployments",
+      "Built AWS data pipelines with Glue, Kinesis, or EMR"
+    ]
+  },
+  {
+    "skill": "PostgreSQL",
+    "category": "Database",
+    "relatedTo": ["MongoDB", "databases", "SQL", "data modeling", "backend APIs"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "medium",
+    "acceptableClaims": [
+      "Worked with relational data models using PostgreSQL",
+      "Wrote SQL queries for data retrieval and reporting",
+      "Migrated document-based schemas to relational PostgreSQL tables"
+    ],
+    "blockedClaims": [
+      "Optimized PostgreSQL query performance and indexing for production scale",
+      "Managed PostgreSQL replication and high availability setups"
+    ]
+  },
+  {
+    "skill": "Redis",
+    "category": "Database/Cache",
+    "relatedTo": ["Node.js", "Express", "MongoDB", "API performance", "session management", "caching"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Used Redis for API response caching and session storage",
+      "Integrated Redis with Node.js/Express for rate limiting",
+      "Implemented TTL-based caching strategies using Redis"
+    ],
+    "blockedClaims": [
+      "Managed Redis Cluster for high-availability production workloads"
+    ]
+  },
+  {
+    "skill": "GraphQL",
+    "category": "API",
+    "relatedTo": ["REST APIs", "Node.js", "Express", "React", "backend APIs", "data fetching"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low-medium",
+    "acceptableClaims": [
+      "Built GraphQL APIs using Apollo Server with Node.js",
+      "Replaced REST endpoints with a GraphQL schema for flexible data fetching",
+      "Designed GraphQL resolvers backed by MongoDB"
+    ],
+    "blockedClaims": [
+      "Optimized GraphQL subscriptions and real-time data at production scale"
+    ]
+  },
+  {
+    "skill": "React",
+    "category": "Frontend",
+    "relatedTo": ["JavaScript", "TypeScript", "React Native", "Next.js", "component-based UI", "frontend"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Built React component libraries for web dashboards",
+      "Developed React single-page applications with hooks and context",
+      "Integrated React frontends with REST and GraphQL APIs"
+    ],
+    "blockedClaims": [
+      "Led React performance optimization for apps with millions of users"
+    ]
+  },
+  {
+    "skill": "Next.js",
+    "category": "Frontend/Fullstack",
+    "relatedTo": ["React", "JavaScript", "TypeScript", "Node.js", "SSR", "frontend routing"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Built full-stack web applications using Next.js with API routes",
+      "Used Next.js SSR and SSG for performance-optimized frontend pages",
+      "Deployed Next.js apps to Vercel with environment-based configuration"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "TypeScript",
+    "category": "Language",
+    "relatedTo": ["JavaScript", "Node.js", "React", "Express"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Migrated JavaScript codebases to TypeScript for type safety",
+      "Used TypeScript with Node.js/Express and React projects",
+      "Defined interfaces and generics for API request/response types"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "FastAPI",
+    "category": "Backend",
+    "relatedTo": ["Python", "REST APIs", "async programming", "Pydantic", "backend services"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Built async REST APIs using Python FastAPI with Pydantic validation",
+      "Designed FastAPI backends with MongoDB and environment-based configuration",
+      "Developed AI-integrated APIs using FastAPI and Anthropic SDK"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "Kubernetes",
+    "category": "DevOps",
+    "relatedTo": ["Docker", "DevOps", "container orchestration"],
+    "learnability": "slow",
+    "proofProjectDifficulty": "hard",
+    "riskLevel": "very-high",
+    "acceptableClaims": [
+      "Familiar with Kubernetes concepts including pods, deployments, and services"
+    ],
+    "blockedClaims": [
+      "Managed production Kubernetes clusters",
+      "Configured Helm charts and Kubernetes autoscaling",
+      "Built CI/CD pipelines on Kubernetes"
+    ]
+  },
+  {
+    "skill": "CI/CD",
+    "category": "DevOps",
+    "relatedTo": ["GitHub", "Docker", "deployment", "testing", "automation"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Set up GitHub Actions pipelines for automated testing and deployment",
+      "Implemented CI/CD workflows for Node.js and Python projects",
+      "Automated Docker builds and deployments using GitHub Actions"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "Microservices",
+    "category": "Architecture",
+    "relatedTo": ["Node.js", "Express", "Docker", "REST APIs", "event-driven architecture"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "medium",
+    "acceptableClaims": [
+      "Designed modular service architecture with independently deployable Node.js services",
+      "Built loosely coupled backend services communicating over REST APIs",
+      "Applied microservice patterns to separate concerns in backend architecture"
+    ],
+    "blockedClaims": [
+      "Managed production microservices with service mesh and distributed tracing"
+    ]
+  },
+  {
+    "skill": "RabbitMQ",
+    "category": "Message Queue",
+    "relatedTo": ["event-driven architecture", "Node.js", "Python", "async processing", "Kafka"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "medium",
+    "acceptableClaims": [
+      "Implemented task queues using RabbitMQ with Node.js/Python workers",
+      "Used RabbitMQ for async job processing between backend services"
+    ],
+    "blockedClaims": [
+      "Managed production RabbitMQ with clustering and high availability"
+    ]
+  },
+  {
+    "skill": "Swift",
+    "category": "Mobile",
+    "relatedTo": ["iOS development"],
+    "learnability": "slow",
+    "proofProjectDifficulty": "hard",
+    "riskLevel": "very-high",
+    "acceptableClaims": [],
+    "blockedClaims": [
+      "Built iOS applications using Swift",
+      "Any Swift claim without significant prior iOS experience"
+    ]
+  },
+  {
+    "skill": "React Native",
+    "category": "Mobile",
+    "relatedTo": ["React", "JavaScript", "TypeScript", "mobile development", "cross-platform"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "low-medium",
+    "acceptableClaims": [
+      "Built cross-platform mobile applications using React Native",
+      "Integrated React Native apps with Node.js/Python REST APIs"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "MongoDB",
+    "category": "Database",
+    "relatedTo": ["Node.js", "Python", "NoSQL", "data modeling", "aggregation"],
+    "learnability": "fast",
+    "proofProjectDifficulty": "easy",
+    "riskLevel": "low",
+    "acceptableClaims": [
+      "Designed MongoDB schemas and aggregation pipelines for analytics",
+      "Used Mongoose ODM for schema validation and querying in Node.js",
+      "Optimized MongoDB queries with indexes for API performance"
+    ],
+    "blockedClaims": []
+  },
+  {
+    "skill": "Elasticsearch",
+    "category": "Search/Analytics",
+    "relatedTo": ["MongoDB", "data pipelines", "search", "log aggregation", "Node.js"],
+    "learnability": "moderate",
+    "proofProjectDifficulty": "medium",
+    "riskLevel": "medium",
+    "acceptableClaims": [
+      "Integrated Elasticsearch for full-text search in a Node.js backend",
+      "Indexed MongoDB data into Elasticsearch for search and aggregation"
+    ],
+    "blockedClaims": [
+      "Managed production Elasticsearch clusters with sharding and replication"
+    ]
+  }
+]
