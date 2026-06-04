@@ -105,6 +105,8 @@ Place your resume in the project root (or set `RESUME_PATH` in `.env`):
 
 ```
 JobSearchTool/resume.docx
+
+Make sure your resume is under this exact name.
 ```
 
 Must be a **`.docx`** file (Word). The tool extracts text and never commits this file to git.
